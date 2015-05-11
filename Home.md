@@ -12,13 +12,13 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 
 NB : J'ai juste les fonctionnalités du premier pavé. Vous êtes libre de mettre à jour les user story (US) et décrire également les autres fonctionnalités.
 
-Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)
-Hackaton | 001 | Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI | A spécifier
-Hackaton | 002 | Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI | A spécifier
-Hackaton | 003 | Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI | A spécifier
-Hackaton | 004 | Accepter par SMS un tarif soumis pour la production qu'on a soumis à la plateforme DOSSOAGRI | A spécifier
-Hackaton | 005 | Ecrire une alerte à envoyer par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | A spécifier
-Hackaton | 006 | Envoyer une alerte écrite par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | A spécifier
-Hackaton | 007 | Se connecter à une source de données climatique (à identifier, voir avec le service Météo du Niger ???) et générer automatiquement des alertes à envoyer par SMS aux ageiculteurs à partir d'un batch tournant sur la plateforme DOSSOAGRI | A spécifier
+|Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)|
+|Hackaton | 001 | Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI | A spécifier|
+|Hackaton | 002 | Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
+|Hackaton | 003 | Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI | A spécifier|
+|Hackaton | 004 | Accepter par SMS un tarif soumis pour la production qu'on a soumis à la plateforme DOSSOAGRI | A spécifier|
+|Hackaton | 005 | Ecrire une alerte à envoyer par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
+|Hackaton | 006 | Envoyer une alerte écrite par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
+|Hackaton | 007 | Se connecter à une source de données climatique (à identifier, voir avec le service Météo du Niger ???) et générer automatiquement des alertes à envoyer par SMS aux agriculteurs à partir d'un batch tournant sur la plateforme DOSSOAGRI | A spécifier|
 
 ...
