@@ -14,6 +14,7 @@ NB : J'ai juste les fonctionnalités du premier pavé. Vous êtes libre de mettr
 
 |Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)|
 |----------|-------------|-------|--------------------------------------------|
+|Hackaton | 000 | Enregistrement des utilisateurs sur la plateforme DOSSOAGRI | A spécifier |
 |Hackaton | [001](https://github.com/defus/dossoagri/wiki/User-story-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-DOSSOAGRI) | [Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI](https://github.com/defus/dossoagri/wiki/User-story-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-DOSSOAGRI) | A spécifier|
 |Hackaton | 002 | Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
 |Hackaton | 003 | Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI | A spécifier|
