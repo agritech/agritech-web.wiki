@@ -13,6 +13,7 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 NB : J'ai juste les fonctionnalités du premier pavé. Vous êtes libre de mettre à jour les user story (US) et décrire également les autres fonctionnalités.
 
 |Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)|
+|----------|-------------|-------|--------------------------------------------|
 |Hackaton | 001 | Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI | A spécifier|
 |Hackaton | 002 | Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
 |Hackaton | 003 | Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI | A spécifier|
