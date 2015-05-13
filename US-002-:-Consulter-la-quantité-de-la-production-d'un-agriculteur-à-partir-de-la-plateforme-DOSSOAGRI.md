@@ -1,6 +1,6 @@
 # User story 002 : Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI
 
-# Story
+## Story
 
 `En tant que utilisateur disposant disposant des privilèges de consultation des soumissions des estimations de recoltes des éleveurs et agriculteurs au niveau de la plateforme DOSSOAGRI,`
 
