@@ -1,6 +1,6 @@
 # User story 001 : Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI
 
-# Story
+## Story
 
 `En tant que agriculteur disposant d'un compte enregistré (et le code correspondant) au niveau de la plateforme DOSSOAGRI pour un type de culture donné,`
 
