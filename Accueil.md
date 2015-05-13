@@ -16,7 +16,7 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 |----------|-------------|-------|--------------------------------------------|-------|
 |Hackaton | 000 | Enregistrer les utilisateurs sur la plateforme DOSSOAGRI | A spécifier | 
 |Hackaton | [001](https://github.com/defus/dossoagri/wiki/User-story-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-DOSSOAGRI) | [Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI](https://github.com/defus/dossoagri/wiki/User-story-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-DOSSOAGRI) | En dev | Ibrahim |
-|Hackaton | 002 | Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI | En dev | Landry |
+|Hackaton | [002](https://github.com/defus/dossoagri/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI](https://github.com/defus/dossoagri/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En dev | Landry |
 |Hackaton | 003 | Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI | A spécifier|
 |Hackaton | 004 | Accepter par SMS un tarif soumis pour la production qu'on a soumis à la plateforme DOSSOAGRI | A spécifier|
 |Hackaton | 005 | Ecrire une alerte à envoyer par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
