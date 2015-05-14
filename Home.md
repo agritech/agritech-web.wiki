@@ -37,7 +37,7 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 
 |Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)| Owner |
 |----------|-------------|-------|--------------------------------------------|-------|
-|Hackaton  | 013 | Saisir les lieux de cultures avec leurs caractéristiques | A spécifier |  |
+|Hackaton  | 013 | Saisir les lieux de cultures avec leurs caractéristiques | [koudjo](https://github.com/defus/dossoagri/wiki/Saisir-les-lieux-de-cultures-avec-leurs-caract%C3%A9ristiques) |  |
 |Hackaton  | 014 | Afficher les lieux de culture sur la carte | A spécifier |  |
 |Hackaton  | 015 | Saisir pour une période donnée les cultures propices à une zone de culture donnée | A spécifier |  |
 
