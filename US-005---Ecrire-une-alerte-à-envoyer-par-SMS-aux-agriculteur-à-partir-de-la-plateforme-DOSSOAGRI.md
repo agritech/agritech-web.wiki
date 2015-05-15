@@ -2,11 +2,11 @@ En tant que administrateur je souhaite écrire une alerte a envoyer par SMS aux 
 
 On pourra distinguer des catégories d'alertes
 
-==> Tempête
-==> Changement climatique
-==> Travaux infrastructurels
-==> Rappel rendez - vous veto
-==> Rappel conseil entretien betail
-==> Alerte services régulation marché (prix des semences, ...)
-==> Autres événements
 
+* Tempête
+* Changement climatique
+* Travaux infrastructurels
+* Rappel rendez - vous veto
+* Rappel conseil entretien betail
+* Alerte services régulation marché (prix des semences, ...)
+* Autres événements
