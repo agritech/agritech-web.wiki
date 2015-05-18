@@ -10,7 +10,7 @@ Bienvenue sur le projet DOSSO AGRICULTURE
 
 Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identifiés. 
 
-### Itérations de la régulation de la porudtcion en fonction du climat et du marché
+### Itérations de la régulation de la production en fonction du climat et du marché
 
 |Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)| Owner |
 |----------|-------------|-------|--------------------------------------------|-------|
@@ -40,3 +40,12 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 |Hackaton  | 013 | [Saisir les lieux de cultures avec leurs caractéristiques](https://github.com/defus/dossoagri/wiki/Saisir-les-lieux-de-cultures-avec-leurs-caract%C3%A9ristiques) | dev | koudjo  |
 |Hackaton  | 014 | Afficher les lieux de culture sur la carte | A spécifier | koudjo |
 |Hackaton  | 015 | Saisir pour une période donnée les cultures propices à une zone de culture donnée | A spécifier | koudjo | 
+
+### Itération pour améliorer le contenu marketing de la plateforme
+L'objectif de ces stories est d'améliorer le contenu marketing de la plateforme en travaillant sur le look-end-feel et sur du contenu qu'on peut partager sur les réseaux sociaux ou avec les partnaires (fiche produit, thème graphique, images, ...)
+
+|Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)| Owner |
+|----------|-------------|-------|--------------------------------------------|-------|
+|Hackaton  | 016 | Réaliser la charte graphique du produit | A spécifier |  |
+|Hackaton  | 017 | Réaliser la fiche produit | A spécifier |  |
+|Hackaton  | 018 | Travailler avec une association agricole locale pour tuner le produit | A spécifier | | 
