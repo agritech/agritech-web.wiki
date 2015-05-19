@@ -49,3 +49,16 @@ L'objectif de ces stories est d'améliorer le contenu marketing de la plateforme
 |Hackaton  | 016 | Réaliser la charte graphique du produit | A spécifier |  |
 |Hackaton  | 017 | Réaliser la fiche produit | A spécifier |  |
 |Hackaton  | 018 | Travailler avec une association agricole locale pour tuner le produit | A spécifier | | 
+
+
+### Pâturages
+
+Je propose d'ajouter une mini itération de gestion des pâturages et des routes sécurisées donnant accès à ces pâturages. Les conflits entre agriculteurs et éleveurs sont fréquents au Niger à cause des soucis de détérioration des récoltes par les troupeaux. Elle pourra contenir
+
+Peut être un mécanisme permettant de recueillir des données volumétriques concernant les pâturages et qui permettront de prédire le niveau de pâturage à prévoir pour une région (en samplant avec les informations pluviométriques) afin de pouvoir gérer l'intensité de la consommation et pouvoir lever des alertes sur les risques d'excès de consommation qui entraînerait un appauvrissement de la terre.
+
+|Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)| Owner |
+|----------|-------------|-------|--------------------------------------------|-------|
+|Hackaton  | 019 | Repérer les pâturages (une sorte de cartographie sans doute un peu plus mouvante que celles des zones agricoles) | A spécifier |  |
+|Hackaton  | 020 | Tracer les différentes routes sécurisées entre les campements d'élevage et les zones de pâturage ainsi que les routes entre ces zones de pâturage et les points d'eau | A spécifier |  |
+
