@@ -15,11 +15,11 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 |Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)| Owner |
 |----------|-------------|-------|--------------------------------------------|-------|
 |Hackaton | 000 | Enregistrer les utilisateurs sur la plateforme DOSSOAGRI | A spécifier | 
-|Hackaton | [001](https://github.com/defus/dossoagri/wiki/US-001-:-Envoyer-par-SMS-la-quantité-de-sa-production-à-la-plateforme-DOSSOAGRI) | [Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI](https://github.com/defus/dossoagri/wiki/US-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-DOSSOAGRI) | En test | Ibrahim |
-|Hackaton | [002](https://github.com/defus/dossoagri/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI](https://github.com/defus/dossoagri/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En test | Landry |
-|Hackaton | [003](https://github.com/defus/dossoagri/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI](https://github.com/defus/dossoagri/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En test | Landry |
+|Hackaton | [001](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantité-de-sa-production-à-la-plateforme-DOSSOAGRI) | [Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-DOSSOAGRI) | En test | Ibrahim |
+|Hackaton | [002](https://github.com/agritech/agritech-web/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI](https://github.com/agritech/agritech-web/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En test | Landry |
+|Hackaton | [003](https://github.com/agritech/agritech-web/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI](https://github.com/agritech/agritech-web/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En test | Landry |
 |Hackaton | 004 | Accepter par SMS un tarif soumis pour la production qu'on a soumis à la plateforme DOSSOAGRI | A spécifier|
-|Hackaton | [005](https://github.com/defus/dossoagri/wiki/US-005---Ecrire-une-alerte-%C3%A0-envoyer-par-SMS-aux-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | Ecrire une alerte à envoyer par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | Mergé/A Tester| Alain |
+|Hackaton | [005](https://github.com/agritech/agritech-web/wiki/US-005---Ecrire-une-alerte-%C3%A0-envoyer-par-SMS-aux-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | Ecrire une alerte à envoyer par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | Mergé/A Tester| Alain |
 |Hackaton | 006 | Envoyer une alerte écrite par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
 |Hackaton | 007 | Se connecter à une source de données climatique (à identifier, voir avec le service Météo du Niger ???) et générer automatiquement des alertes à envoyer par SMS aux agriculteurs à partir d'un batch tournant sur la plateforme DOSSOAGRI | A spécifier|
 
@@ -37,7 +37,7 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 
 |Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)| Owner |
 |----------|-------------|-------|--------------------------------------------|-------|
-|Hackaton  | 013 | [Saisir les lieux de cultures avec leurs caractéristiques](https://github.com/defus/dossoagri/wiki/Saisir-les-lieux-de-cultures-avec-leurs-caract%C3%A9ristiques) | dev | koudjo  |
+|Hackaton  | 013 | [Saisir les lieux de cultures avec leurs caractéristiques](https://github.com/agritech/agritech-web/wiki/Saisir-les-lieux-de-cultures-avec-leurs-caract%C3%A9ristiques) | dev | koudjo  |
 |Hackaton  | 014 | Afficher les lieux de culture sur la carte | A spécifier | koudjo |
 |Hackaton  | 015 | Saisir pour une période donnée les cultures propices à une zone de culture donnée | A spécifier | koudjo | 
 
