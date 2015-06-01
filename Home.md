@@ -1,5 +1,5 @@
-# Introduction au projet DOSSO AGRICULTURE
-Bienvenue sur le projet DOSSO AGRICULTURE
+# Introduction au projet AGRITECH
+Bienvenue sur le projet AGRITECH
 
 ## Fonctionnalités (macro)
 * Aider les agriculteurs à réguler leur production en fonction du climat et du marché
@@ -14,8 +14,8 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 
 |Itération | #User Story | Titre | Statut (A spécifier, En dev, En test, Fini)| Owner |
 |----------|-------------|-------|--------------------------------------------|-------|
-|Hackaton | 000 | Enregistrer les utilisateurs sur la plateforme DOSSOAGRI | A spécifier | 
-|Hackaton | [001](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantité-de-sa-production-à-la-plateforme-DOSSOAGRI) | [Envoyer par SMS la quantité de sa production à la plateforme DOSSOAGRI](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-DOSSOAGRI) | En test | Ibrahim |
+|Hackaton | [000](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantité-de-sa-production-à-la-plateforme-AGRITECH)  | Enregistrer les utilisateurs sur la plateforme DOSSOAGRI | A spécifier | 
+|Hackaton | [001](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantité-de-sa-production-à-la-plateforme-AGRITECH) | [Envoyer par SMS la quantité de sa production à la plateforme AGRITECH](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-AGRITECH) | En test | Ibrahim |
 |Hackaton | [002](https://github.com/agritech/agritech-web/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Consulter la quantité de la production d'un agriculteur à partir de la plateforme DOSSOAGRI](https://github.com/agritech/agritech-web/wiki/US-002-:-Consulter-la-quantit%C3%A9-de-la-production-d'un-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En test | Landry |
 |Hackaton | [003](https://github.com/agritech/agritech-web/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI](https://github.com/agritech/agritech-web/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En test | Landry |
 |Hackaton | 004 | Accepter par SMS un tarif soumis pour la production qu'on a soumis à la plateforme DOSSOAGRI | A spécifier|
@@ -61,4 +61,3 @@ Peut être un mécanisme permettant de recueillir des données volumétriques co
 |----------|-------------|-------|--------------------------------------------|-------|
 |Hackaton  | 019 | Repérer les pâturages (une sorte de cartographie sans doute un peu plus mouvante que celles des zones agricoles) | A spécifier |  |
 |Hackaton  | 020 | Tracer les différentes routes sécurisées entre les campements d'élevage et les zones de pâturage ainsi que les routes entre ces zones de pâturage et les points d'eau | A spécifier |  |
-
