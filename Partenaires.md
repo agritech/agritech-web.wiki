@@ -6,5 +6,5 @@
 * BP 212 Niamey, NIGER
 * Tél (227) 20 72 22 20/20 72 33 93
 * Fax (227) 20 73 26 05
-* email : afdniamey@afd.fr
+* Email : afdniamey@afd.fr
 
