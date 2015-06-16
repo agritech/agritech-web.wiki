@@ -23,10 +23,10 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 |Hackaton | [000-6](https://github.com/agritech/agritech-web/wiki/US-000-6)  | [Merger les comptes sociaux et le compte applicatif dans la page de profil](https://github.com/agritech/agritech-web/wiki/US-000-6) | A spécifier | |
 |Hackaton | [001](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantité-de-sa-production-à-la-plateforme-AGRITECH) | [Envoyer par SMS la quantité de sa production à la plateforme AGRITECH](https://github.com/agritech/agritech-web/wiki/US-001-:-Envoyer-par-SMS-la-quantit%C3%A9-de-sa-production-%C3%A0-la-plateforme-AGRITECH) | En test | Ibrahim |
 |Hackaton | [002](https://github.com/agritech/agritech-web/wiki/US-002) | [Gérer la production d'un agriculteur à partir de la plateforme](https://github.com/agritech/agritech-web/wiki/US-002) | En test |  |
-|Hackaton | [002-1](https://github.com/agritech/agritech-web/wiki/US-002-2) | [Gérer ses exploitations dans la plateforme Web](https://github.com/agritech/agritech-web/wiki/US-002-2) | En dev | Landry |
+|Hackaton | [002-1](https://github.com/agritech/agritech-web/wiki/US-002-2) | [Gérer ses exploitations dans la plateforme Web](https://github.com/agritech/agritech-web/wiki/US-002-2) | En test |  |
 |Hackaton | [003](https://github.com/agritech/agritech-web/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | [Proposer un tarif pour une soumisse production à partir de la plateforme DOSSOAGRI](https://github.com/agritech/agritech-web/wiki/US-003-:-Proposer-un-tarif-pour-une-soumisse-production-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | En test |  |
 |Hackaton | 004 | Accepter par SMS un tarif soumis pour la production qu'on a soumis à la plateforme DOSSOAGRI | A spécifier|
-|Hackaton | [005](https://github.com/agritech/agritech-web/wiki/US-005---Ecrire-une-alerte-%C3%A0-envoyer-par-SMS-aux-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | Ecrire une alerte à envoyer par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | Mergé/A Tester| Alain |
+|Hackaton | [005](https://github.com/agritech/agritech-web/wiki/US-005---Ecrire-une-alerte-%C3%A0-envoyer-par-SMS-aux-agriculteur-%C3%A0-partir-de-la-plateforme-DOSSOAGRI) | Ecrire une alerte à envoyer par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | En test|  |
 |Hackaton | 006 | Envoyer une alerte écrite par SMS aux agriculteur à partir de la plateforme DOSSOAGRI | A spécifier|
 |Hackaton | 007 | Se connecter à une source de données climatique (à identifier, voir avec le service Météo du Niger ???) et générer automatiquement des alertes à envoyer par SMS aux agriculteurs à partir d'un batch tournant sur la plateforme DOSSOAGRI | A spécifier|
 
@@ -37,8 +37,8 @@ Voici la liste des fonctionnalités à réaliser pour couvrir les pavés identif
 |Hackaton | 008 | Demander le point d'eau le plus proche en envoyant pas SMS le nom de son lieu actuel | A spécifier |  |
 |Hackaton | 009 | Saisir les points d'eaux avec leur localisation géographique| A spécifier |  |
 |Hackaton | 010 | Informer les agriculteurs et éleveurs d'alertes relatives à un point d'eau| A spécifier |  |
-|Hackaton | 011 | Envoyer par SMS un message à la plateforme pour reserver l'acès au point d'eau pour une période donnée| A spécifier |  |
-|Hackaton | 012 | Consulter les reservations enregistrés dans la plateforme pour un point d'eau donné | A spécifier |  |
+|Hackaton | 011 | Envoyer par SMS un message à la plateforme pour réserver l'accès au point d'eau pour une période donnée| A spécifier |  |
+|Hackaton | 012 | Consulter les réservations enregistrés dans la plateforme pour un point d'eau donné | A spécifier |  |
 
 ### Itérations pour cartographier les zones agricoles exploitables du Niger avec les caractéristiques liées a la zone et proposer des types de culture propice a la zone
 
