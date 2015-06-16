@@ -1,3 +1,6 @@
+# Liste des besoins
+* Accès aux données des stations méteo
+
 # Liste de partenaires potentiels
 
 ## [AFD : Agence Française de développement](http://www.afd.fr/home/pays/afrique/geo-afr/portail-niger)
